@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<clothingItem>
+	<m_MaleModel>L_face</m_MaleModel>
+	<m_FemaleModel>L_face</m_FemaleModel>
+	<m_GUID>cc7a69fa-3a22-4f39-868d-633c05b844c4</m_GUID>
+	<m_Static>false</m_Static>
+	<m_AllowRandomTint>false</m_AllowRandomTint>
+	<m_AttachBone></m_AttachBone>
+
+	<textureChoices>FemaleBody01</textureChoices>
+</clothingItem>

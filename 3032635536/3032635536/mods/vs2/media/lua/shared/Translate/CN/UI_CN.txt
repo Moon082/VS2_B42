@@ -1,0 +1,11 @@
+UI_CN = {
+    UI_characreation_Adjustable_face = "胸型",
+	UI_characreation_Adjustable_face_1 = "Bcup",
+	UI_characreation_Adjustable_face_2 = "Dcup",
+	UI_characreation_Adjustable_face_3 = "Gcup",
+
+    UI_characreation_Adjustable_face_label = "胸型",
+}
+
+
+

@@ -1,0 +1,70 @@
+module Base
+{
+	item L_face
+    {
+        Type = Clothing,
+        ClothingItem = L_face,
+        BodyLocation = face,
+        WorldRender = FALSE,
+        Weight = 0,
+    }
+	item B_face
+    {
+        Type = Clothing,
+        ClothingItem = B_face,
+        BodyLocation = face,
+        WorldRender = FALSE,
+        Weight = 0,
+    }
+	item M_face
+    {
+        Type = Clothing,
+        ClothingItem = M_face,
+        BodyLocation = face,
+        WorldRender = FALSE,
+        Weight = 0,
+    }
+
+
+
+ item face1
+	{
+	    DisplayCategory = Accessory,
+		Type = Clothing,
+		DisplayName = 脸2,
+		ClothingItem = face1,
+		BodyLocation = Right_MiddleFinger,
+		Icon = face1,
+		Weight = 0.01,
+		Cosmetic = TRUE,
+		WorldStaticModel = face1,
+	}
+ item face2
+	{
+	    DisplayCategory = Accessory,
+		Type = Clothing,
+		DisplayName = 脸3,
+		ClothingItem = face2,
+		BodyLocation = Right_MiddleFinger,
+		Icon = face2,
+		Weight = 0.01,
+		Cosmetic = TRUE,
+		WorldStaticModel = face2,
+	}
+ item face3
+	{
+	    DisplayCategory = Accessory,
+		Type = Clothing,
+		DisplayName = 脸4,
+		ClothingItem = face3,
+		BodyLocation = Right_MiddleFinger,
+		Icon = face2,
+		Weight = 0.01,
+		Cosmetic = TRUE,
+		WorldStaticModel = face2,
+	}
+}
+
+
+
+
